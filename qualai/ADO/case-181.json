@@ -1,0 +1,131 @@
+{
+  "case_id": null,
+  "title": "web-password check",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://www.saucedemo.com\n2. Type {{cred:Standard User \u2013 saucedemo.com.username}} into the Username field on the Swag Labs login page\n3. Click the 'Login' button on the Swag Labs login page to submit the credentials",
+  "expected_result": "1. Navigate to https://www.saucedemo.com completes successfully\n2. Type 'standard_user' into the Username field on the Swag Labs login page completes successfully\n3. Click the 'Login' button on the Swag Labs login page to submit the credentials completes successfully",
+  "test_data": "Step 2: \"standard_user\"",
+  "recorded_steps": [
+    {
+      "text": "Navigate to https://www.saucedemo.com",
+      "action": {
+        "type": "navigate",
+        "params": {
+          "url": "https://www.saucedemo.com"
+        }
+      },
+      "step_number": 1
+    },
+    {
+      "text": "Type 'standard_user' into the Username field on the Swag Labs login page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "standard_user",
+          "target": "//*[@id=\"user-name\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-15T14:42:36.061Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"username\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"user-name\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"user-name\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Username"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Username"
+            },
+            {
+              "kind": "css",
+              "value": "input[aria-label=\"Username\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"user-name\"]"
+            }
+          ]
+        },
+        "description": "Type 'standard_user' into the Username field on the Swag Labs login page"
+      },
+      "step_number": 2
+    },
+    {
+      "text": "Click the 'Login' button on the Swag Labs login page to submit the credentials",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"login-button\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-15T14:42:51.303Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "expect": {
+            "urlPattern": "https://www.saucedemo.com/inventory.html"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"login-button\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"login-button\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"login-button\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Login"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"login-button\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Login' button on the Swag Labs login page to submit the credentials"
+      },
+      "step_number": 3
+    }
+  ],
+  "approved": true
+}
