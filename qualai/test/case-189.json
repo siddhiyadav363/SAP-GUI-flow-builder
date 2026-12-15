@@ -1,0 +1,206 @@
+{
+  "case_id": null,
+  "title": "Web test validate",
+  "project": "test",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://saucedemo.com\n2. Type {{cred:Error User.username}} in the Username field on the Swag Labs login page\n3. Type the password in the Password field on the Swag Labs login page with value \"secret_sauce\"\n4. Click the 'Login' button on the Swag Labs login page to submit credentials for error_user\n5. compare price of 1st and 3rd product\n6. verify if the 3rd product is Sauce Labs Bolt T-Shirt",
+  "expected_result": "1. Navigate to https://saucedemo.com completes successfully\n2. Type 'error_user' in the Username field on the Swag Labs login page completes successfully\n3. Type the password in the Password field on the Swag Labs login page with value \"secret_sauce\" completes successfully\n4. Click the 'Login' button on the Swag Labs login page to submit credentials for error_user completes successfully\n5. compare price of 1st and 3rd product completes successfully\n6. verify if the 3rd product is Sauce Labs Bolt T-Shirt completes successfully",
+  "test_data": "Step 2: \"error_user\"\nStep 3: \"{{cred:Error User.password}}\"",
+  "recorded_steps": [
+    {
+      "text": "Navigate to https://saucedemo.com",
+      "action": {
+        "type": "navigate",
+        "params": {
+          "url": "https://saucedemo.com"
+        }
+      },
+      "step_number": 1
+    },
+    {
+      "text": "Type 'error_user' in the Username field on the Swag Labs login page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "error_user",
+          "target": "//*[@id=\"user-name\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-15T17:52:22.860Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"username\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"user-name\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"user-name\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Username"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Username"
+            },
+            {
+              "kind": "css",
+              "value": "input[aria-label=\"Username\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"user-name\"]"
+            }
+          ]
+        },
+        "description": "Type 'error_user' in the Username field on the Swag Labs login page"
+      },
+      "step_number": 2
+    },
+    {
+      "text": "Type the password in the Password field on the Swag Labs login page with value \"secret_sauce\"",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "secret_sauce",
+          "target": "//*[@id=\"password\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-15T17:52:29.485Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"password\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"password\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Password"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Password"
+            },
+            {
+              "kind": "css",
+              "value": "input[aria-label=\"Password\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"password\"]"
+            }
+          ]
+        },
+        "description": "Type the password in the Password field on the Swag Labs login page"
+      },
+      "step_number": 3
+    },
+    {
+      "text": "Click the 'Login' button on the Swag Labs login page to submit credentials for error_user",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"login-button\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-15T17:52:37.353Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "expect": {
+            "urlPattern": "https://www.saucedemo.com/inventory.html"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"login-button\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"login-button\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"login-button\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Login"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"login-button\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Login' button on the Swag Labs login page to submit credentials for error_user"
+      },
+      "step_number": 4
+    },
+    {
+      "text": "compare price of 1st and 3rd product",
+      "action": {
+        "type": "analyze",
+        "params": {},
+        "description": "compare price of 1st and 3rd product"
+      },
+      "step_number": 5
+    },
+    {
+      "text": "verify if the 3rd product is Sauce Labs Bolt T-Shirt",
+      "action": {
+        "type": "analyze",
+        "params": {},
+        "description": "verify if the 3rd product is Sauce Labs Bolt T-Shirt"
+      },
+      "step_number": 6
+    }
+  ],
+  "approved": true
+}
