@@ -1,0 +1,12 @@
+{
+  "case_id": "TC_ADO_22",
+  "title": "TC_ADO_22_Create Purchase Order from PR 0010002352 in ME21N",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. open me51n\n2. add material as 2092\n3. add quanity as 12, and plant mth1\n4. save transaction\n5. Capture the PR number (for example 1239863564) from the field or screen where it appears, and store it as {{var:pr_number}} for the steps that follow\n6. Open transaction ME21N\n7. Enter Purchase Requisition number the new document number in the PR field and press Enter (PR number = {{var:pr_number}})",
+  "expected_result": "1. open me51n completes successfully\n2. add material as 2092 completes successfully\n3. add quanity as 12, and plant mth1 completes successfully\n4. save transaction completes successfully\n5. Capture the PR number (for example 1239863564) from the field or screen where it appears, and store it as {{var:pr_number}} for the steps that follow completes successfully\n6. Open transaction ME21N completes successfully\n7. Enter Purchase Requisition number the new document number in the PR field and press Enter (PR number = {{var:pr_number}}) completes successfully",
+  "test_data": "Transaction Code: ME51N\nTransaction Code 2: ME21N",
+  "recorded_steps": null,
+  "approved": true
+}
