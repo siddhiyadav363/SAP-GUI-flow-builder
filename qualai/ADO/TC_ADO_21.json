@@ -1,0 +1,12 @@
+{
+  "case_id": "TC_ADO_21",
+  "title": "TC_ADO_21_Component me51n me21n",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. open me51n\n2. add material as 2092\n3. add quanity as 12, and plant mth1\n4. save transaction\n5. Open transaction ME21N\n6. Enter Purchase Requisition number the new document number in the PR field and press Enter",
+  "expected_result": "1. open me51n completes successfully\n2. add material as 2092 completes successfully\n3. add quanity as 12, and plant mth1 completes successfully\n4. save transaction completes successfully\n5. Open transaction ME21N completes successfully\n6. Enter Purchase Requisition number the new document number in the PR field and press Enter completes successfully",
+  "test_data": "Transaction Code: ME51N\nTransaction Code 2: ME21N",
+  "recorded_steps": null,
+  "approved": true
+}
