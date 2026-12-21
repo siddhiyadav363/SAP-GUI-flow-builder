@@ -1,0 +1,261 @@
+{
+  "case_id": null,
+  "title": "validate web",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://saucedemo.com\n2. Type {{cred:Standard User \u2013 saucedemo.com.username}} into the Username field on the Swag Labs login page\n3. Type the password into the Password field on the Swag Labs login page with value \"secret_sauce\"\n4. Click the 'Login' button on the Swag Labs login page to submit the credentials\n5. validate of the price of sauce labs backpack is 20\n6. compare if the price of sauce labs backapck is less than sauce labs bolt t-shirt\n7. assert if the page has frock product in inventory page\n8. verify if the page has frock product in inventory page\n9. verify if the page has sauce labs backpack product in inventory page",
+  "expected_result": "1. Navigate to https://saucedemo.com completes successfully\n2. Type 'standard_user' into the Username field on the Swag Labs login page completes successfully\n3. Type the password into the Password field on the Swag Labs login page with value \"secret_sauce\" completes successfully\n4. Click the 'Login' button on the Swag Labs login page to submit the credentials completes successfully\n5. validate of the price of sauce labs backpack is 20 completes successfully\n6. compare if the price of sauce labs backapck is less than sauce labs bolt t-shirt completes successfully\n7. assert if the page has frock product in inventory page completes successfully\n8. verify if the page has frock product in inventory page completes successfully\n9. verify if the page has sauce labs backpack product in inventory page completes successfully",
+  "test_data": "Step 2: \"standard_user\"\nStep 3: \"{{cred:Standard User \u2013 saucedemo.com.password}}\"",
+  "recorded_steps": [
+    {
+      "text": "Navigate to https://saucedemo.com",
+      "action": {
+        "type": "navigate",
+        "params": {
+          "url": "https://saucedemo.com"
+        }
+      },
+      "step_number": 1
+    },
+    {
+      "text": "Type 'standard_user' into the Username field on the Swag Labs login page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "standard_user",
+          "target": "//*[@id=\"user-name\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-16T09:53:05.199Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"username\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"user-name\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"user-name\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Username"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Username"
+            },
+            {
+              "kind": "css",
+              "value": "input[aria-label=\"Username\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"user-name\"]"
+            }
+          ]
+        },
+        "description": "Type 'standard_user' into the Username field on the Swag Labs login page"
+      },
+      "step_number": 2
+    },
+    {
+      "text": "Type the password into the Password field on the Swag Labs login page with value \"secret_sauce\"",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "secret_sauce",
+          "target": "//*[@id=\"password\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-16T09:53:12.108Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"password\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"password\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"password\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Password"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Password"
+            },
+            {
+              "kind": "css",
+              "value": "input[aria-label=\"Password\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"password\"]"
+            }
+          ]
+        },
+        "description": "Type the password into the Password field on the Swag Labs login page"
+      },
+      "step_number": 3
+    },
+    {
+      "text": "Click the 'Login' button on the Swag Labs login page to submit the credentials",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"login-button\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-16T09:53:18.874Z"
+          },
+          "page": {
+            "title": "Swag Labs",
+            "urlPattern": "https://www.saucedemo.com"
+          },
+          "expect": {
+            "urlPattern": "https://www.saucedemo.com/inventory.html"
+          },
+          "locators": [
+            {
+              "kind": "testid",
+              "value": "[data-test=\"login-button\"]"
+            },
+            {
+              "kind": "id",
+              "value": "[id=\"login-button\"]"
+            },
+            {
+              "kind": "name",
+              "value": "input[name=\"login-button\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Login"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"login-button\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Login' button on the Swag Labs login page to submit the credentials"
+      },
+      "step_number": 4
+    },
+    {
+      "text": "validate of the price of sauce labs backpack is 20",
+      "action": {
+        "type": "assert",
+        "params": {
+          "op": "equals",
+          "label": "Sauce Labs Backpack price should be $20.00",
+          "source": "element",
+          "target": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+          "expected": "$20.00"
+        },
+        "description": "Verify the price of Sauce Labs Backpack is $20"
+      },
+      "step_number": 5
+    },
+    {
+      "text": "compare if the price of sauce labs backapck is less than sauce labs bolt t-shirt",
+      "action": {
+        "type": "assert",
+        "params": {
+          "op": "lt",
+          "label": "Sauce Labs Backpack price should be less than Sauce Labs Bolt T-Shirt price",
+          "source": "element",
+          "target": "//*[@id=\"contents_wrapper\"]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[2]/div[1]",
+          "expected": "15.99"
+        },
+        "description": "Assert that Sauce Labs Backpack price ($29.99) is less than Sauce Labs Bolt T-Shirt price ($15.99)"
+      },
+      "step_number": 6
+    },
+    {
+      "text": "assert if the page has frock product in inventory page",
+      "action": {
+        "type": "assert",
+        "params": {
+          "op": "not_contains",
+          "label": "Frock product should not be present in inventory",
+          "source": "page",
+          "expected": "frock"
+        },
+        "description": "Assert that the inventory page does not contain a frock product"
+      },
+      "step_number": 7
+    },
+    {
+      "text": "verify if the page has frock product in inventory page",
+      "action": {
+        "type": "assert",
+        "params": {
+          "op": "not_contains",
+          "label": "Frock product not present in inventory",
+          "source": "page",
+          "expected": "frock"
+        },
+        "description": "Verify that no frock product exists in the inventory page"
+      },
+      "step_number": 8
+    },
+    {
+      "text": "verify if the page has sauce labs backpack product in inventory page",
+      "action": {
+        "type": "assert",
+        "params": {
+          "op": "equals",
+          "label": "Sauce Labs Backpack product is visible on the inventory page",
+          "source": "element",
+          "target": "//*[@id=\"item_4_title_link\"]/div[1]",
+          "expected": "Sauce Labs Backpack"
+        },
+        "description": "Verify that the Sauce Labs Backpack product is present on the inventory page"
+      },
+      "step_number": 9
+    }
+  ],
+  "approved": true
+}
