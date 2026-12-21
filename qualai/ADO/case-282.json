@@ -1,0 +1,280 @@
+{
+  "case_id": null,
+  "title": "Create Purchase Order from Purchase Requisition in ME21N",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @GUI {{data:Transaction Code}}\n2. Open transaction {{data:Transaction}}\n3. Enter Purchase Requisition number the new document number in the item line and press Enter\n4. Enter Purch. Org: {{data:Purch. Org}}, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}} and press Enter\n5. Expand Header and enter Purch. Org: {{data:Purch. Org}}, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}}\n6. Enter Purch. Org: {{data:Purch. Org}} and press Enter\n7. Press Save\n8. Press Hold to save the document on hold",
+  "expected_result": "1. @GUI {{data:Transaction Code}} completes successfully\n2. Open transaction {{data:Transaction}} completes successfully\n3. Enter Purchase Requisition number the new document number in the item line and press Enter completes successfully\n4. Enter Purch. Org: {{data:Purch. Org}}, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}} and press Enter completes successfully\n5. Expand Header and enter Purch. Org: {{data:Purch. Org}}, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}} completes successfully\n6. Enter Purch. Org: {{data:Purch. Org}} and press Enter completes successfully\n7. Press Save completes successfully\n8. Press Hold to save the document on hold completes successfully",
+  "test_data": "Transaction Code: ME51N\nTransaction: ME21N\nPurch. Org: MTH1\nCompany Code: 9000\nPurch. Group: MT1\nStep 2: Purchase requisition \"0010002342\"\nStep 3: MEPO1313-MAHN1 \"10\", MEPO1313-MAHN2 \"20\", MEPO1313-MAHN3 \"30\", MEPO1313-INSMK \"Unrestricted use\", MEPO1313-PLIFZ \"5\", MEPO1313-IPRKZ \"D\"\nStep 4: Purchasing Group \"mt1\", Company Code \"9000\", MEPO_TOPLINE-BSART \"NB Standard PO (Direct)\", MEPO1211-TXZ01 \"Testing Material\", MEPO1211-MEINS \"EA\"\nStep 6: Plant (MEPO1222-EKORG) \"MTH1\"",
+  "recorded_steps": [
+    {
+      "text": "@GUI ME51N",
+      "step_number": 1
+    },
+    {
+      "text": "Open transaction ME21N",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.start_transaction",
+              "action": {
+                "kind": "sap.start_transaction",
+                "tcode": "ME21N"
+              },
+              "summary": "Open transaction ME21N"
+            }
+          ]
+        },
+        "description": "Open transaction ME21N"
+      },
+      "values": [
+        {
+          "label": "Purchase requisition",
+          "value": "0010002342",
+          "source": "plan",
+          "detached": true
+        }
+      ],
+      "step_number": 2
+    },
+    {
+      "text": "Enter Purchase Requisition number the new document number in the item line and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1211/tblSAPLMEGUITC_1211/ctxtMEPO1211-BANFN[27,0]": "{{doc:1}}"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill MEPO1211-BANFN: the new document number"
+            },
+            {
+              "ok": false,
+              "kind": "sap.vkey",
+              "action": {
+                "key": 0,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Enter"
+            }
+          ]
+        },
+        "description": "Enter Purchase Requisition number the new document number in the item line and press Enter"
+      },
+      "step_number": 3
+    },
+    {
+      "text": "Enter Purch. Org: MTH1, Purch. Group: MT1, Company Code: 9000 and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.press",
+              "action": {
+                "kind": "sap.press",
+                "target": {
+                  "id": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB1:SAPLMEVIEWS:1100/subSUB1:SAPLMEVIEWS:4000/btnDYN_4000-BUTTON",
+                  "name": null,
+                  "text": null,
+                  "tooltip": "Expand Header Ctrl+F2"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Press Expand Header Ctrl+F2"
+            },
+            {
+              "ok": false,
+              "kind": "sap.vkey",
+              "action": {
+                "key": 0,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Enter"
+            }
+          ]
+        },
+        "description": "Enter Purch. Org: MTH1, Purch. Group: MT1, Company Code: 9000 and press Enter"
+      },
+      "values": [
+        {
+          "label": "Purchasing Group",
+          "value": "mt1",
+          "source": "answer",
+          "detached": true,
+          "technical_id": "ekgrp"
+        },
+        {
+          "label": "Company Code",
+          "value": "9000",
+          "source": "answer",
+          "detached": true,
+          "technical_id": "bukrs"
+        }
+      ],
+      "step_number": 4
+    },
+    {
+      "text": "Expand Header and enter Purch. Org: MTH1, Purch. Group: MT1, Company Code: 9000",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.press",
+              "action": {
+                "kind": "sap.press",
+                "target": {
+                  "id": "wnd[0]/usr/subSUB0:SAPLMEGUI:0019/subSUB1:SAPLMEVIEWS:1100/subSUB1:SAPLMEVIEWS:4000/btnDYN_4000-BUTTON",
+                  "name": null,
+                  "text": null,
+                  "tooltip": "Expand Header Ctrl+F2"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Press Expand Header Ctrl+F2"
+            },
+            {
+              "kind": "sap.vkey",
+              "action": {
+                "key": 0,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Enter"
+            }
+          ]
+        },
+        "description": "Expand Header and enter Purch. Org: MTH1, Purch. Group: MT1, Company Code: 9000"
+      },
+      "step_number": 5
+    },
+    {
+      "text": "Enter Purch. Org: MTH1 and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB1:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1102/tabsHEADER_DETAIL/tabpTABHDT8/ssubTABSTRIPCONTROL2SUB:SAPLMEGUI:1221/ctxtMEPO1222-EKORG": "MTH1"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill Plant (MEPO1222-EKORG): MTH1"
+            }
+          ]
+        },
+        "description": "Enter Purch. Org: MTH1 and press Enter"
+      },
+      "step_number": 6
+    },
+    {
+      "text": "Press Save",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.vkey",
+              "action": {
+                "key": 11,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Save"
+            }
+          ]
+        },
+        "description": "Press Save"
+      },
+      "step_number": 7
+    },
+    {
+      "text": "Press Hold to save the document on hold",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.handle_popup",
+              "action": {
+                "kind": "sap.handle_popup",
+                "answer": "press",
+                "window": "wnd[1]",
+                "button_text": "Hold"
+              },
+              "summary": "Popup: press Hold"
+            }
+          ]
+        },
+        "description": "Press Hold to save the document on hold"
+      },
+      "step_number": 8
+    }
+  ],
+  "approved": true
+}
