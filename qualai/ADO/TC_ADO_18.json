@@ -1,0 +1,12 @@
+{
+  "case_id": "TC_ADO_18",
+  "title": "TC_ADO_18_Login to SauceDemo with standard_user",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://www.saucedemo.com to begin the login process\n2. Type {{cred:Standard User \u2013 saucedemo.com.username}} into the Username textbox on the Swag Labs login page\n3. Clear the Password field and type the correct password {{cred:Standard User \u2013 saucedemo.com.password}} in the Password textbox on the Swag Labs login page (replacing the incorrect placeholder text)\n4. Click the 'Login' button on the Swag Labs login page to submit the credentials",
+  "expected_result": "1. Navigate to https://www.saucedemo.com to begin the login process completes successfully\n2. Type {{cred:Standard User \u2013 saucedemo.com.username}} into the Username textbox on the Swag Labs login page completes successfully\n3. Clear the Password field and type the correct password {{cred:Standard User \u2013 saucedemo.com.password}} in the Password textbox on the Swag Labs login page (replacing the incorrect placeholder text) completes successfully\n4. Click the 'Login' button on the Swag Labs login page to submit the credentials completes successfully",
+  "test_data": "URL: https://www.saucedemo.com",
+  "recorded_steps": null,
+  "approved": true
+}
