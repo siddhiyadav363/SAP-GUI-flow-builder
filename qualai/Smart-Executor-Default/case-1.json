@@ -1,0 +1,12 @@
+{
+  "case_id": null,
+  "title": "Sauce lab 3 products cart",
+  "project": "Smart Executor \u2013 Default",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://saucedemo.com\n2. add username as {{cred:Standard User \u2013 saucedemo.com.username}} and password as {{cred:Standard User \u2013 saucedemo.com.password}}\n3. add password secret_sauce\n4. click on login butoon\n5. Click 'Add to cart' button for Sauce Labs Backpack\n6. Click 'Add to cart' button for Sauce Labs Bike Light\n7. show cart\n8. Click the 'Continue Shopping' button to go back to the product listing page\n9. scroll down\n10. add Sauce Labs Fleece Jacket to cart",
+  "expected_result": "1. Navigate to https://saucedemo.com completes successfully\n2. add username as standard_user and password as secret_sauce completes successfully\n3. add password secret_sauce completes successfully\n4. click on login butoon completes successfully\n5. Click 'Add to cart' button for Sauce Labs Backpack completes successfully\n6. Click 'Add to cart' button for Sauce Labs Bike Light completes successfully\n7. show cart completes successfully\n8. Click the 'Continue Shopping' button to go back to the product listing page completes successfully\n9. scroll down completes successfully\n10. add Sauce Labs Fleece Jacket to cart completes successfully",
+  "test_data": "Step 2: \"{{cred:Standard User \u2013 saucedemo.com.password}}\"\nStep 3: \"{{cred:Standard User \u2013 saucedemo.com.password}}\"",
+  "recorded_steps": null,
+  "approved": true
+}
