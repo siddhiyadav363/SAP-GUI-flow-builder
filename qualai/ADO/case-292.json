@@ -1,0 +1,25 @@
+{
+  "case_id": null,
+  "title": "component price output input",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @web-login-price\n2. @web-input-price",
+  "expected_result": "1. @web-login-price completes successfully\n2. @web-input-price completes successfully",
+  "test_data": null,
+  "recorded_steps": [
+    {
+      "text": "@web-login-price",
+      "engine": "web",
+      "segment_id": "s1",
+      "step_number": 1
+    },
+    {
+      "text": "@web-input-price",
+      "engine": "web",
+      "segment_id": "s1",
+      "step_number": 2
+    }
+  ],
+  "approved": true
+}
