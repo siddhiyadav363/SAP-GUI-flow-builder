@@ -1,0 +1,17 @@
+{
+  "case_id": null,
+  "title": "Create Purchase Requisition for Material 2092",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @GUI create PR",
+  "expected_result": "1. @GUI create PR completes successfully",
+  "test_data": null,
+  "recorded_steps": [
+    {
+      "text": "@GUI create PR",
+      "step_number": 1
+    }
+  ],
+  "approved": true
+}
