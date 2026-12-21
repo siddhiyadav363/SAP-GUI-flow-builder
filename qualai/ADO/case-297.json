@@ -1,0 +1,27 @@
+{
+  "case_id": null,
+  "title": "web login problem",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to {{data:URL}}\n2. @web-login-problem",
+  "expected_result": "1. Navigate to {{data:URL}} completes successfully\n2. @web-login-problem completes successfully",
+  "test_data": "URL: https://www.saucedemo.com",
+  "recorded_steps": [
+    {
+      "text": "Navigate to {{data:URL}}",
+      "action": {
+        "type": "navigate",
+        "params": {
+          "url": "https://www.saucedemo.com"
+        }
+      },
+      "step_number": 1
+    },
+    {
+      "text": "@web-login-problem",
+      "step_number": 2
+    }
+  ],
+  "approved": true
+}
