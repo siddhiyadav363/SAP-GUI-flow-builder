@@ -1,0 +1,318 @@
+{
+  "case_id": null,
+  "title": "Create Purchase Order from Purchase Requisition 0010002334",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Enter T Code {{data:T Code}} and press Enter\n2. Enter Material: {{data:Material}}, Quantity: {{data:Quantity}}, Plant: {{data:Plant}} in the first item row\n3. Click Save to create the purchase requisition\n4. Open transaction {{data:Transaction}}\n5. Enter Vendor: {{data:Vendor}}, Purch. Org.: MTH1, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}}\n6. Enter Purchase Requisition: the new document number in the item line and press Enter\n7. Click on Save",
+  "expected_result": "1. Enter T Code {{data:T Code}} and press Enter completes successfully\n2. Enter Material: {{data:Material}}, Quantity: {{data:Quantity}}, Plant: {{data:Plant}} in the first item row completes successfully\n3. Click Save to create the purchase requisition completes successfully\n4. Open transaction {{data:Transaction}} completes successfully\n5. Enter Vendor: {{data:Vendor}}, Purch. Org.: MTH1, Purch. Group: {{data:Purch. Group}}, Company Code: {{data:Company Code}} completes successfully\n6. Enter Purchase Requisition: the new document number in the item line and press Enter completes successfully\n7. Click on Save completes successfully",
+  "test_data": "Vendor: 6000000071\nT Code: ME51N\nTransaction: ME21N\nMaterial: 2092\nPlant: MTH1\nCompany Code: 9000\nPurch. Group: MT1\nQuantity: 10\nStep 1: MEREQ_TOPLINE-BSART \"NB Purchase Requisition\", DYN_6000-LIST \"1 New Item\"\nStep 2: Item 1, Material \"2092\", Item 1, Quantity \"10\", Item 1, Plant \"MTH1\", DYN_6000-LIST \"1 [ 10 ] 2092 , Testing Material\", MEREQ3316-BLCKD \"Not Blocked\"\nStep 4: Transaction \"ME21N\", Purchase requisition \"0010002334\"\nStep 5: Vendor (MEPO_TOPLINE-SUPERFIELD) \"6000000071\", Plant (MEPO1222-EKORG) \"MTH1\", Purchasing group (MEPO1222-EKGRP) \"MT1\", Company code (MEPO1222-BUKRS) \"9000\", MEPO_TOPLINE-BSART \"NB Standard PO (Direct)\"\nStep 6: MEPO1211-TXZ01 \"Testing Material\", MEPO1211-MEINS \"EA\", MEPO1211-ELPEI \"D\", MEPO1211-NETPR \"2.000,00\", MEPO1211-PEINH \"1\", MEPO1313-INSMK \"Unrestricted use\", MEPO1313-PLIFZ \"5\"",
+  "recorded_steps": [
+    {
+      "text": "Enter T Code ME51N and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.start_transaction",
+              "action": {
+                "kind": "sap.start_transaction",
+                "tcode": "ME51N"
+              },
+              "summary": "Open transaction ME51N"
+            }
+          ]
+        },
+        "description": "Enter T Code ME51N and press Enter"
+      },
+      "step_number": 1
+    },
+    {
+      "text": "Enter Material: 2092, Quantity: 10, Plant: MTH1 in the first item row",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.table_fill",
+              "action": {
+                "kind": "sap.table_fill",
+                "rows": [
+                  {
+                    "value": "2092"
+                  }
+                ],
+                "table": "wnd[0]/usr/subSUB0:SAPLMEGUI:0016/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:3212/cntlGRIDCONTROL/shellcont/shell",
+                "columns": {
+                  "value": "MATNR"
+                },
+                "start_row": 0
+              },
+              "summary": "Item 1, Material: 2092"
+            },
+            {
+              "kind": "sap.table_fill",
+              "action": {
+                "kind": "sap.table_fill",
+                "rows": [
+                  {
+                    "value": "10"
+                  }
+                ],
+                "table": "wnd[0]/usr/subSUB0:SAPLMEGUI:0016/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:3212/cntlGRIDCONTROL/shellcont/shell",
+                "columns": {
+                  "value": "MENGE"
+                },
+                "start_row": 0
+              },
+              "summary": "Item 1, Quantity: 10"
+            },
+            {
+              "kind": "sap.table_fill",
+              "action": {
+                "kind": "sap.table_fill",
+                "rows": [
+                  {
+                    "value": "MTH1"
+                  }
+                ],
+                "table": "wnd[0]/usr/subSUB0:SAPLMEGUI:0016/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:3212/cntlGRIDCONTROL/shellcont/shell",
+                "columns": {
+                  "value": "NAME1"
+                },
+                "start_row": 0
+              },
+              "summary": "Item 1, Plant: MTH1"
+            },
+            {
+              "kind": "sap.grid_enter",
+              "action": {
+                "kind": "sap.grid_enter",
+                "table": "wnd[0]/usr/subSUB0:SAPLMEGUI:0016/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:3212/cntlGRIDCONTROL/shellcont/shell",
+                "column": "NAME1"
+              },
+              "summary": "Press Enter in the item list"
+            }
+          ]
+        },
+        "description": "Enter Material: 2092, Quantity: 10, Plant: MTH1 in the first item row"
+      },
+      "step_number": 2
+    },
+    {
+      "text": "Click Save to create the purchase requisition",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.vkey",
+              "action": {
+                "key": 11,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Save"
+            }
+          ]
+        },
+        "description": "Click Save to create the purchase requisition"
+      },
+      "step_number": 3
+    },
+    {
+      "text": "Open transaction ME21N",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.start_transaction",
+              "action": {
+                "kind": "sap.start_transaction",
+                "tcode": "ME21N"
+              },
+              "summary": "Open transaction ME21N"
+            }
+          ]
+        },
+        "description": "Open transaction ME21N"
+      },
+      "values": [
+        {
+          "label": "Transaction",
+          "value": "ME21N",
+          "source": "plan",
+          "detached": true
+        },
+        {
+          "label": "Purchase requisition",
+          "value": "0010002334",
+          "source": "plan",
+          "detached": true
+        }
+      ],
+      "step_number": 4
+    },
+    {
+      "text": "Enter Vendor: 6000000071, Purch. Org.: MTH1, Purch. Group: MT1, Company Code: 9000",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB0:SAPLMEGUI:0030/subSUB1:SAPLMEGUI:1105/ctxtMEPO_TOPLINE-SUPERFIELD": "6000000071"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill Vendor (MEPO_TOPLINE-SUPERFIELD): 6000000071"
+            },
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB1:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1102/tabsHEADER_DETAIL/tabpTABHDT8/ssubTABSTRIPCONTROL2SUB:SAPLMEGUI:1221/ctxtMEPO1222-EKORG": "MTH1"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill Plant (MEPO1222-EKORG): MTH1"
+            },
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB1:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1102/tabsHEADER_DETAIL/tabpTABHDT8/ssubTABSTRIPCONTROL2SUB:SAPLMEGUI:1221/ctxtMEPO1222-EKGRP": "MT1"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill Purchasing group (MEPO1222-EKGRP): MT1"
+            },
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB1:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1102/tabsHEADER_DETAIL/tabpTABHDT8/ssubTABSTRIPCONTROL2SUB:SAPLMEGUI:1221/ctxtMEPO1222-BUKRS": "9000"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill Company code (MEPO1222-BUKRS): 9000"
+            }
+          ]
+        },
+        "description": "Enter Vendor: 6000000071, Purch. Org.: MTH1, Purch. Group: MT1, Company Code: 9000"
+      },
+      "step_number": 5
+    },
+    {
+      "text": "Enter Purchase Requisition: the new document number in the item line and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1211/tblSAPLMEGUITC_1211/ctxtMEPO1211-BANFN[27,0]": "{{doc:1}}"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill MEPO1211-BANFN: the new document number"
+            },
+            {
+              "kind": "sap.vkey",
+              "action": {
+                "key": 0,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Enter"
+            }
+          ]
+        },
+        "description": "Enter Purchase Requisition: the new document number in the item line and press Enter"
+      },
+      "step_number": 6
+    },
+    {
+      "text": "Click on Save",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.vkey",
+              "action": {
+                "key": 11,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Save"
+            }
+          ]
+        },
+        "description": "Click on Save"
+      },
+      "step_number": 7
+    }
+  ],
+  "approved": true
+}
