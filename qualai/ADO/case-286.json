@@ -1,0 +1,21 @@
+{
+  "case_id": null,
+  "title": "component me51n me21n",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @GUI {{data:Transaction Code}}\n2. @GUI {{data:Transaction Code 2}}",
+  "expected_result": "1. @GUI {{data:Transaction Code}} completes successfully\n2. @GUI {{data:Transaction Code 2}} completes successfully",
+  "test_data": "Transaction Code: ME51N\nTransaction Code 2: ME21N",
+  "recorded_steps": [
+    {
+      "text": "@GUI ME51N",
+      "step_number": 1
+    },
+    {
+      "text": "@GUI ME21N",
+      "step_number": 2
+    }
+  ],
+  "approved": true
+}
