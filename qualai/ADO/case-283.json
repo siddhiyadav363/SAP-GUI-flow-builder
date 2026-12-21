@@ -1,0 +1,110 @@
+{
+  "case_id": null,
+  "title": "Create Purchase Order from PR 0010002343 in ME21N",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @GUI create PR\n2. Enter T Code {{data:T Code}} and press Enter\n3. Enter Purchase Requisition number the new document number in the PR field of the first item row and press Enter",
+  "expected_result": "1. @GUI create PR completes successfully\n2. Enter T Code {{data:T Code}} and press Enter completes successfully\n3. Enter Purchase Requisition number the new document number in the PR field of the first item row and press Enter completes successfully",
+  "test_data": "T Code: ME21N\nStep 2: Purchase requisition \"0010002343\", Material \"2092\", Quantity \"10\", Plant \"MTH1\", MEPO_TOPLINE-BSART \"NB Standard PO (Direct)\"\nStep 3: MEPO1211-TXZ01 \"Testing Material\", MEPO1211-MEINS \"EA\", MEPO1211-ELPEI \"D\", MEPO1313-MAHN2 \"20\", MEPO1313-MAHN3 \"30\", MEPO1313-INSMK \"Unrestricted use\", MEPO1313-PLIFZ \"5\"",
+  "recorded_steps": [
+    {
+      "text": "@GUI create PR",
+      "step_number": 1
+    },
+    {
+      "text": "Enter T Code ME21N and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.start_transaction",
+              "action": {
+                "kind": "sap.start_transaction",
+                "tcode": "ME21N"
+              },
+              "summary": "Open transaction ME21N"
+            }
+          ]
+        },
+        "description": "Enter T Code ME21N and press Enter"
+      },
+      "values": [
+        {
+          "label": "Purchase requisition",
+          "value": "0010002343",
+          "source": "plan",
+          "detached": true
+        },
+        {
+          "label": "Material",
+          "value": "2092",
+          "source": "plan",
+          "detached": true
+        },
+        {
+          "label": "Quantity",
+          "value": "10",
+          "source": "plan",
+          "detached": true
+        },
+        {
+          "label": "Plant",
+          "value": "MTH1",
+          "source": "plan",
+          "detached": true
+        }
+      ],
+      "step_number": 2
+    },
+    {
+      "text": "Enter Purchase Requisition number the new document number in the PR field of the first item row and press Enter",
+      "action": {
+        "type": "sap_steps",
+        "params": {
+          "system": {
+            "sid": "S4C",
+            "host": "mhana09",
+            "user": "SYADAV",
+            "client": "100",
+            "description": "S4C HANA"
+          },
+          "actions": [
+            {
+              "kind": "sap.set_fields",
+              "action": {
+                "kind": "sap.set_fields",
+                "values": {
+                  "wnd[0]/usr/subSUB0:SAPLMEGUI:0013/subSUB2:SAPLMEVIEWS:1100/subSUB2:SAPLMEVIEWS:1200/subSUB1:SAPLMEGUI:1211/tblSAPLMEGUITC_1211/ctxtMEPO1211-BANFN[27,0]": "{{doc:1}}"
+                },
+                "window": "wnd[0]"
+              },
+              "summary": "Fill MEPO1211-BANFN: the new document number"
+            },
+            {
+              "ok": false,
+              "kind": "sap.vkey",
+              "action": {
+                "key": 0,
+                "kind": "sap.vkey",
+                "window": "wnd[0]"
+              },
+              "summary": "Press Enter"
+            }
+          ]
+        },
+        "description": "Enter Purchase Requisition number the new document number in the PR field of the first item row and press Enter"
+      },
+      "step_number": 3
+    }
+  ],
+  "approved": true
+}
