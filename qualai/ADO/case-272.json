@@ -1,0 +1,1021 @@
+{
+  "case_id": null,
+  "title": "PR to PO to GR to Supplier Invoice end-to-end flow",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Navigate to the SAP Fiori launchpad URL: https://mhana09.mouritech.net:50100/sap/bc/ui2/flp?sap-client=100&sap-language=EN#Shell-home\n2. Type username {{cred:Test02 \u2013 saucedemo.com.username}} in the User field on the SAP Fiori login page\n3. Type password {{cred:Test02 \u2013 saucedemo.com.password}} in the Password field on the SAP Fiori login page\n4. Click the 'Log On' button on the SAP Fiori login page to complete authentication with TEST02 credentials\n5. Click the 'Open Search' button in the Shell Bar to open the search bar\n6. Type 'Manage Purchase Requisitions' in the Search bar in the Shell Bar\n7. Click 'Manage Purchase Requisitions - Professional' in the search results dialog to open the application\n8. Click on Create to start creating a new Purchase Requisition.\n9. Navigate to the Items tab.\n10. Click the 'Create' button in the 'Purchase Requisition Items' toolbar to create a new item\n11. Click the 'Material' button in the 'Available Actions' dialog to select Material as the item type\n12. Type 'MTH1' in the Plant field in the General Information section of the Purchase Requisition Item form\n13. Click the 'MTH1' gridcell in the 'Available Values' dialog to select Plant MTH1 (the row where Plant column shows 'MTH1')\n14. Type '2092' in the Material field in the General Information section of the Purchase Requisition Item form\n15. Click the '2092' gridcell in the 'Available Values' dialog to select Material 2092 (the row where Material column shows '2092' and Plant shows 'MTH1')\n16. Type 'ZROM' in the Storage Location field in the General Information section of the Purchase Requisition Item form\n17. Click the 'ZROM' gridcell in the 'Available Values' dialog to select Storage Location ZROM\n18. Click the 'Quantity and Date' tab in the anchor bar of the Purchase Requisition Item page\n19. Click the 'Quantity EA' textbox in the 'Quantity and Date' section to focus it\n20. Type '10' in the 'Quantity EA' textbox in the 'Quantity and Date' section of the Purchase Requisition Item page\n21. Click Apply.\n22. Click the 'Create' button in the footer of the New Purchase Requisition page to create the purchase requisition\n23. Click the 'Create' button in the Warning confirmation dialog to confirm creation of the purchase requisition despite the delivery date warning\n24. Copy the output value Purchase Requisition Number.",
+  "expected_result": "1. Navigate to the SAP Fiori launchpad URL: https://mhana09.mouritech.net:50100/sap/bc/ui2/flp?sap-client=100&sap-language=EN#Shell-home completes successfully\n2. Type username 'TEST02' in the User field on the SAP Fiori login page completes successfully\n3. Type password 'Welcome@123' in the Password field on the SAP Fiori login page completes successfully\n4. Click the 'Log On' button on the SAP Fiori login page to complete authentication with TEST02 credentials completes successfully\n5. Click the 'Open Search' button in the Shell Bar to open the search bar completes successfully\n6. Type 'Manage Purchase Requisitions' in the Search bar in the Shell Bar completes successfully\n7. Click 'Manage Purchase Requisitions - Professional' in the search results dialog to open the application completes successfully\n8. Click on Create to start creating a new Purchase Requisition. completes successfully\n9. Navigate to the Items tab. completes successfully\n10. Click the 'Create' button in the 'Purchase Requisition Items' toolbar to create a new item completes successfully\n11. Click the 'Material' button in the 'Available Actions' dialog to select Material as the item type completes successfully\n12. Type 'MTH1' in the Plant field in the General Information section of the Purchase Requisition Item form completes successfully\n13. Click the 'MTH1' gridcell in the 'Available Values' dialog to select Plant MTH1 (the row where Plant column shows 'MTH1') completes successfully\n14. Type '2092' in the Material field in the General Information section of the Purchase Requisition Item form completes successfully\n15. Click the '2092' gridcell in the 'Available Values' dialog to select Material 2092 (the row where Material column shows '2092' and Plant shows 'MTH1') completes successfully\n16. Type 'ZROM' in the Storage Location field in the General Information section of the Purchase Requisition Item form completes successfully\n17. Click the 'ZROM' gridcell in the 'Available Values' dialog to select Storage Location ZROM completes successfully\n18. Click the 'Quantity and Date' tab in the anchor bar of the Purchase Requisition Item page completes successfully\n19. Click the 'Quantity EA' textbox in the 'Quantity and Date' section to focus it completes successfully\n20. Type '10' in the 'Quantity EA' textbox in the 'Quantity and Date' section of the Purchase Requisition Item page completes successfully\n21. Click Apply. completes successfully\n22. Click the 'Create' button in the footer of the New Purchase Requisition page to create the purchase requisition completes successfully\n23. Click the 'Create' button in the Warning confirmation dialog to confirm creation of the purchase requisition despite the delivery date warning completes successfully\n24. Copy the output value Purchase Requisition Number. completes successfully and its purchase_requisition_number is read",
+  "test_data": null,
+  "recorded_steps": [
+    {
+      "text": "Navigate to the SAP Fiori launchpad URL: https://mhana09.mouritech.net:50100/sap/bc/ui2/flp?sap-client=100&sap-language=EN#Shell-home",
+      "action": {
+        "type": "navigate",
+        "params": {
+          "url": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp?sap-client=100&sap-language=EN#Shell-home"
+        },
+        "description": "Navigate to the SAP Fiori launchpad URL"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 1
+    },
+    {
+      "text": "Type username {{cred:Test02 \u2013 saucedemo.com.username}} in the User field on the SAP Fiori login page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "TEST02",
+          "target": "//*[@id=\"USERNAME_BLOCK\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:48:46.808Z"
+          },
+          "page": {
+            "title": "Logon",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "name",
+              "value": "input[name=\"sap-user\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "User"
+            },
+            {
+              "kind": "label",
+              "value": "User"
+            },
+            {
+              "kind": "placeholder",
+              "value": "User"
+            },
+            {
+              "kind": "css",
+              "value": "input[title=\"User\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"USERNAME_BLOCK\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type username 'TEST02' in the User field on the SAP Fiori login page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 2
+    },
+    {
+      "text": "Type password {{cred:Test02 \u2013 saucedemo.com.password}} in the Password field on the SAP Fiori login page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "{{cred:Test02 \u2013 saucedemo.com.password}}",
+          "target": "//*[@id=\"PASSWORD_BLOCK\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:48:57.468Z"
+          },
+          "page": {
+            "title": "Logon",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "name",
+              "value": "input[name=\"sap-password\"]"
+            },
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Password"
+            },
+            {
+              "kind": "label",
+              "value": "Password"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Password"
+            },
+            {
+              "kind": "css",
+              "value": "input[title=\"Password\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"PASSWORD_BLOCK\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type password 'Welcome@123' in the Password field on the SAP Fiori login page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 3
+    },
+    {
+      "text": "Click the 'Log On' button on the SAP Fiori login page to complete authentication with TEST02 credentials",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"LOGIN_LINK\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:49:07.936Z"
+          },
+          "page": {
+            "title": "Logon",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"LOGIN_LINK\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Log On"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Log On"
+            },
+            {
+              "kind": "css",
+              "value": "button[title=\"Log On\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"LOGIN_LINK\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Log On' button on the SAP Fiori login page to complete authentication with TEST02 credentials"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 4
+    },
+    {
+      "text": "Click the 'Open Search' button in the Shell Bar to open the search bar",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"sf\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:49:25.146Z"
+          },
+          "page": {
+            "title": "Home",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"sf\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Open Search"
+            },
+            {
+              "tag": "a",
+              "kind": "text",
+              "value": "\ue00d"
+            },
+            {
+              "kind": "css",
+              "value": "a[aria-label=\"Open Search\"]"
+            },
+            {
+              "kind": "css",
+              "value": "a[title=\"Open Search\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"sf\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Open Search' button in the Shell Bar to open the search bar"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 5
+    },
+    {
+      "text": "Type 'Manage Purchase Requisitions' in the Search bar in the Shell Bar",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "Manage Purchase Requisitions",
+          "target": "//*[@id=\"searchFieldInShell-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:49:40.171Z"
+          },
+          "page": {
+            "title": "Home",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "name",
+              "value": "input[name=\"search\"]"
+            },
+            {
+              "kind": "placeholder",
+              "value": "Search"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"searchFieldInShell-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type 'Manage Purchase Requisitions' in the Search bar in the Shell Bar"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 6
+    },
+    {
+      "text": "Click 'Manage Purchase Requisitions - Professional' in the search results dialog to open the application",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"searchFieldInShell-input-popup-table-tblBody\"]/tr[2]/td[2]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:49:54.855Z"
+          },
+          "page": {
+            "title": "Home",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "gridcell",
+              "value": "Manage Purchase Requisitions - Professional"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"searchFieldInShell-input-popup-table-tblBody\"]/tr[2]/td[2]"
+            }
+          ]
+        },
+        "description": "Click 'Manage Purchase Requisitions - Professional' in the search results dialog to open the application"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 7
+    },
+    {
+      "text": "Click on Create to start creating a new Purchase Requisition.",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ListReport.view.ListReport::C_PurchaseReqnHeader--addEntry\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:50:07.385Z"
+          },
+          "page": {
+            "title": "Manage Purchase Requisitions - Professional",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ListReport.view.ListReport::C_PurchaseReqnHeader--addEntry\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Create"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Create"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ListReport.view.ListReport::C_PurchaseReqnHeader--addEntry\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Create' button in the Purchase Requisitions toolbar to start creating a new Purchase Requisition"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 8
+    },
+    {
+      "text": "Navigate to the Items tab.",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--to_PurchaseReqnItem::com.sap.vocabularies.UI.v1.LineItem::Item::Section-anchor\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:50:22.052Z"
+          },
+          "page": {
+            "title": "Purchase Requisition",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--to_PurchaseReqnItem::com.sap.vocabularies.UI.v1.LineItem::Item::Section-anchor\"]"
+            },
+            {
+              "kind": "role",
+              "role": "option",
+              "value": "Items"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Items"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--to_PurchaseReqnItem::com.sap.vocabularies.UI.v1.LineItem::Item::Section-anchor\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Items' tab in the anchor bar navigation of the New Purchase Requisition page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 9
+    },
+    {
+      "text": "Click the 'Create' button in the 'Purchase Requisition Items' toolbar to create a new item",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--iCreateItembutton\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:50:30.696Z"
+          },
+          "page": {
+            "title": "Purchase Requisition",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--iCreateItembutton\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--iCreateItembutton\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Create' button in the 'Purchase Requisition Items' toolbar to create a new item"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 10
+    },
+    {
+      "text": "Click the 'Material' button in the 'Available Actions' dialog to select Material as the item type",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"material\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:50:45.541Z"
+          },
+          "page": {
+            "title": "Purchase Requisition",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"material\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Material"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Material"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"material\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Material' button in the 'Available Actions' dialog to select Material as the item type"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 11
+    },
+    {
+      "text": "Type 'MTH1' in the Plant field in the General Information section of the Purchase Requisition Item form",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "MTH1",
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--com.sap.vocabularies.UI.v1.Identification::Plant::Field-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:51:06.619Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Plant"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--com.sap.vocabularies.UI.v1.Identification::Plant::Field-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type 'MTH1' in the Plant field in the General Information section of the Purchase Requisition Item form"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 12
+    },
+    {
+      "text": "Click the 'MTH1' gridcell in the 'Available Values' dialog to select Plant MTH1 (the row where Plant column shows 'MTH1')",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--com.sap.vocabularies.UI.v1.Identification::Plant::Field-input-popup-table-tblBody\"]/tr[3]/td[2]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:51:23.132Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "css",
+              "value": "internal:role=gridcell[name=\"MTH1\"s] >> visible=true >> nth=2"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--com.sap.vocabularies.UI.v1.Identification::Plant::Field-input-popup-table-tblBody\"]/tr[3]/td[2]"
+            }
+          ]
+        },
+        "description": "Click the 'MTH1' gridcell in the 'Available Values' dialog to select Plant MTH1 (the row where Plant column shows 'MTH1')"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 13
+    },
+    {
+      "text": "Type '2092' in the Material field in the General Information section of the Purchase Requisition Item form",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "2092",
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo02::Material::Field-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:51:38.636Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Material"
+            },
+            {
+              "kind": "label",
+              "value": "Material"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo02::Material::Field-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type '2092' in the Material field in the General Information section of the Purchase Requisition Item form"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 14
+    },
+    {
+      "text": "Click the '2092' gridcell in the 'Available Values' dialog to select Material 2092 (the row where Material column shows '2092' and Plant shows 'MTH1')",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo02::Material::Field-input-popup-table-tblBody\"]/tr[1]/td[2]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:51:50.312Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "gridcell",
+              "value": "2092"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo02::Material::Field-input-popup-table-tblBody\"]/tr[1]/td[2]"
+            }
+          ]
+        },
+        "description": "Click the '2092' gridcell in the 'Available Values' dialog to select Material 2092 (the row where Material column shows '2092' and Plant shows 'MTH1')"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 15
+    },
+    {
+      "text": "Type 'ZROM' in the Storage Location field in the General Information section of the Purchase Requisition Item form",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "ZROM",
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo03::StorageLocation::Field-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:52:04.802Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Storage Location"
+            },
+            {
+              "kind": "label",
+              "value": "Storage Location"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo03::StorageLocation::Field-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type 'ZROM' in the Storage Location field in the General Information section of the Purchase Requisition Item form"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 16
+    },
+    {
+      "text": "Click the 'ZROM' gridcell in the 'Available Values' dialog to select Storage Location ZROM",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo03::StorageLocation::Field-input-popup-table-tblBody\"]/tr[1]/td[2]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:52:20.463Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "gridcell",
+              "value": "ZROM"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iGeneralInfo03::StorageLocation::Field-input-popup-table-tblBody\"]/tr[1]/td[2]"
+            }
+          ]
+        },
+        "description": "Click the 'ZROM' gridcell in the 'Available Values' dialog to select Storage Location ZROM"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 17
+    },
+    {
+      "text": "Click the 'Quantity and Date' tab in the anchor bar of the Purchase Requisition Item page",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDateFacet::Section-anchor\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:52:30.032Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDateFacet::Section-anchor\"]"
+            },
+            {
+              "kind": "role",
+              "role": "option",
+              "value": "Quantity and Date"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Quantity and Date"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--objectPage-anchBar-ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDateFacet::Section-anchor\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Quantity and Date' tab in the anchor bar of the Purchase Requisition Item page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 18
+    },
+    {
+      "text": "Click the 'Quantity EA' textbox in the 'Quantity and Date' section to focus it",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDate01::RequestedQuantity::Field-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:52:46.647Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Quantity EA"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDate01::RequestedQuantity::Field-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Click the 'Quantity EA' textbox in the 'Quantity and Date' section to focus it"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 19
+    },
+    {
+      "text": "Type '10' in the 'Quantity EA' textbox in the 'Quantity and Date' section of the Purchase Requisition Item page",
+      "action": {
+        "type": "type",
+        "params": {
+          "value": "10",
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDate01::RequestedQuantity::Field-input-content\"]/input[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:52:58.818Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "role",
+              "role": "textbox",
+              "value": "Quantity EA"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--iQuantityDate01::RequestedQuantity::Field-input-content\"]/input[1]"
+            }
+          ]
+        },
+        "description": "Type '10' in the 'Quantity EA' textbox in the 'Quantity and Date' section of the Purchase Requisition Item page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 20
+    },
+    {
+      "text": "Click Apply.",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--footerObjectPageBackTo\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:53:06.617Z"
+          },
+          "page": {
+            "title": "Purchase Requisition Item",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--footerObjectPageBackTo\"]"
+            },
+            {
+              "kind": "role",
+              "role": "button",
+              "value": "Apply"
+            },
+            {
+              "tag": "button",
+              "kind": "text",
+              "value": "Apply"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnItem--footerObjectPageBackTo\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Apply' button at the bottom of the Purchase Requisition Item page"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 21
+    },
+    {
+      "text": "Click the 'Create' button in the footer of the New Purchase Requisition page to create the purchase requisition",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--activate\"]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:53:21.074Z"
+          },
+          "page": {
+            "title": "Purchase Requisition",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "id",
+              "value": "[id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--activate\"]"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--activate\"]"
+            }
+          ]
+        },
+        "description": "Click the 'Create' button in the footer of the New Purchase Requisition page to create the purchase requisition"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 22
+    },
+    {
+      "text": "Click the 'Create' button in the Warning confirmation dialog to confirm creation of the purchase requisition despite the delivery date warning",
+      "action": {
+        "type": "click",
+        "params": {
+          "target": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--ShowConfirmationOnDraftActivate-footer\"]/button[1]"
+        },
+        "capture": {
+          "v": 1,
+          "meta": {
+            "viewport": {
+              "width": 1180,
+              "height": 700
+            },
+            "capturedAt": "2026-12-17T13:53:39.845Z"
+          },
+          "page": {
+            "title": "Purchase Requisition",
+            "urlPattern": "https://mhana09.mouritech.net:50100/sap/bc/ui2/flp"
+          },
+          "locators": [
+            {
+              "kind": "css",
+              "value": "internal:role=button[name=\"Create\"s] >> visible=true >> nth=0"
+            },
+            {
+              "kind": "xpath",
+              "value": "//*[@id=\"ui.s2p.mm.profrequisition.maintains1::sap.suite.ui.generic.template.ObjectPage.view.Details::C_PurchaseReqnHeader--ShowConfirmationOnDraftActivate-footer\"]/button[1]"
+            }
+          ]
+        },
+        "description": "Click the 'Create' button in the Warning confirmation dialog to confirm creation of the purchase requisition despite the delivery date warning"
+      },
+      "engine": "web",
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 23
+    },
+    {
+      "text": "Copy the output value Purchase Requisition Number.",
+      "action": {
+        "type": "analyze",
+        "params": {},
+        "description": "Copy the output value Purchase Requisition Number."
+      },
+      "engine": "web",
+      "outputs": [
+        "purchase_requisition_number"
+      ],
+      "app_hint": "fiori",
+      "segment_id": "s1",
+      "step_number": 24
+    }
+  ],
+  "approved": true
+}
