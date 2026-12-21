@@ -1,0 +1,12 @@
+{
+  "case_id": null,
+  "title": "saucedemo one product",
+  "project": "Smart Executor \u2013 Default",
+  "version": 3,
+  "pre_condition": null,
+  "steps": "1. Navigate to https://saucedemo.com\n2. Type {{cred:Standard User \u2013 saucedemo.com.username}} into the username input field\n3. Type {{cred:Standard User \u2013 saucedemo.com.password}} into the password input field\n4. Type the username {{cred:Standard User \u2013 saucedemo.com.username}} into the username field\n5. Type the password {{cred:Standard User \u2013 saucedemo.com.password}} into the password field\n6. Click the Login button to submit the credentials and navigate to the inventory page\n7. Click the 'Test.allTheThings() T-Shirt (Red)' product title link to view its details\n8. Click the 'Add to cart' button on the Test.allTheThings() T-Shirt (Red) product detail page\n9. Click the 'Remove' button to remove the Test.allTheThings() T-Shirt (Red) from the cart",
+  "expected_result": "1. Navigate to https://saucedemo.com completes successfully\n2. Type 'standard_user' into the username input field completes successfully\n3. Type 'secret_sauce' into the password input field completes successfully\n4. Type the username 'standard_user' into the username field completes successfully\n5. Type the password 'secret_sauce' into the password field completes successfully\n6. Click the Login button to submit the credentials and navigate to the inventory page completes successfully\n7. Click the 'Test.allTheThings() T-Shirt (Red)' product title link to view its details completes successfully\n8. Click the 'Add to cart' button on the Test.allTheThings() T-Shirt (Red) product detail page completes successfully\n9. Click the 'Remove' button to remove the Test.allTheThings() T-Shirt (Red) from the cart completes successfully",
+  "test_data": "Step 2: \"standard_user\"\nStep 3: \"{{cred:Standard User \u2013 saucedemo.com.password}}\"\nStep 4: \"standard_user\"\nStep 5: \"{{cred:Standard User \u2013 saucedemo.com.password}}\"",
+  "recorded_steps": null,
+  "approved": true
+}
