@@ -1,0 +1,12 @@
+{
+  "case_id": "TC_XRAY_SCRUM_13",
+  "title": "TC_XRAY_SCRUM_13_Create Purchase Requisition",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. Enter T-Code ME51N and press Enter\n2. Enter Header Description 'create pr', Item Short Text 'hey', Quantity 12, Unit EA, Plant mth1\n3. Enter Material Number 2092 in item row 0\n4. Press Enter to validate item details\n5. Click 'Expand Header' to open the header section\n6. Enter Header Text 'create pr' and click Save",
+  "expected_result": "1. Enter T-Code ME51N and press Enter completes successfully\n2. Enter Header Description 'create pr', Item Short Text 'hey', Quantity 12, Unit EA, Plant mth1 completes successfully\n3. Enter Material Number 2092 in item row 0 completes successfully\n4. Press Enter to validate item details completes successfully\n5. Click 'Expand Header' to open the header section completes successfully\n6. Enter Header Text 'create pr' and click Save completes successfully",
+  "test_data": null,
+  "recorded_steps": null,
+  "approved": true
+}
