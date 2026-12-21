@@ -1,0 +1,21 @@
+{
+  "case_id": "TC_ADO_23",
+  "title": "TC_ADO_23_Create Purchase Order from PR 0010002352 in ME21N",
+  "project": "ADO",
+  "version": 1,
+  "pre_condition": null,
+  "steps": "1. @GUI ME51N\n2. @GUI ME21N",
+  "expected_result": "1. @GUI ME51N completes successfully\n2. @GUI ME21N completes successfully",
+  "test_data": "Transaction Code: ME51N\nTransaction Code 2: ME21N",
+  "recorded_steps": [
+    {
+      "text": "@GUI ME51N",
+      "step_number": 1
+    },
+    {
+      "text": "@GUI ME21N",
+      "step_number": 2
+    }
+  ],
+  "approved": true
+}
